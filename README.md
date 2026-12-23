@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Fady Naffa 👋</h1>
 
 <p align="center">
-  <b>Senior Staff Engineer @ Toptal · Technical Co-Founder · Ruby on Rails & LLM pipelines</b><br>
+  <b>Senior Software Engineer and Tech Lead @ Toptal · Ruby on Rails · Agentic AI and MCP · Security research</b><br>
   📍 Amman, Jordan · 13+ years building and scaling enterprise products
 </p>
 
@@ -16,10 +16,12 @@
 
 ### 🚀 What I do
 
-- 🤖 **AI engineering at Toptal.** I build production LLM pipelines for hiring products: structured job posts, hiring feasibility, semantic search expansion, and candidate screening for an agentic sourcing service.
+- 🤖 **AI engineering at Toptal.** I build agentic AI workflows and production LLM features for hiring products: an LLM sourcing agent that judges candidates only on evidence quoted from their profile, and an MCP (Model Context Protocol) server with its own OAuth 2 authorization server.
+- 🔐 **Security research with AI agents.** Agents that hunt for vulnerabilities, prove each finding in a sandbox and open the patch as a pull request for a person to approve.
+- ⚙️ **AI in the development process.** LLM-powered CI with Claude Code and GitHub Actions: AI code review, risk tiers that gate auto-merge, and shared agent skills.
 - 🛡️ **The systems around the model.** Structured outputs, cost caps, idempotent background jobs, predictable retries, and test suites that keep guardrails holding under load.
 - 💳 **Payments and compliance.** Stripe, PayPal and payroll integrations, ledgers, refunds, invoicing, and KYC/KYB verification at ZenHR and Oyster.
-- 👥 **Leadership.** I have led and mentored teams of 10+ engineers at ZenHR, Oyster and Toptal.
+- 👥 **Leadership.** I have led and mentored teams of 10+ engineers at ZenHR and Oyster.
 
 ### 🛠️ Tech stack
 
@@ -35,6 +37,8 @@
 ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
 ![GCP](https://img.shields.io/badge/GCP-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
 
@@ -49,7 +53,7 @@
 
 ### 🏢 Where I've worked
 
-**Toptal** · **Oyster** · **Sensor Tower** · **Contentful** · **Equiti Group** · **ZenHR** (Technical Co-Founder) · **MenaITech** · **Prodigi Corporation**
+**Toptal** · **Oyster** · **revie.io** · **Talent Inc** · **Sensor Tower** · **Contentful** · **ZenHR** (Head of Engineering, technical co-founder) · **MenaITech** · **Prodigi Corporation**
 
 <p align="center">
   <i>Most of my day-to-day work lives in private company repos. See <a href="https://fadynaffa3.github.io/">my website</a> for the full story.</i>
