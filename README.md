@@ -21,7 +21,7 @@
 - ⚙️ **AI in the development process.** LLM-powered CI with Claude Code and GitHub Actions: AI code review, risk tiers that gate auto-merge, and shared agent skills.
 - 🛡️ **The systems around the model.** Structured outputs, cost caps, idempotent background jobs, predictable retries, and test suites that keep guardrails holding under load.
 - 💳 **Payments and compliance.** Stripe, PayPal and payroll integrations, ledgers, refunds, invoicing, and KYC/KYB verification at ZenHR and Oyster.
-- 👥 **Leadership.** I have led and mentored teams of 10+ engineers at ZenHR and Oyster.
+- 👥 **Leadership.** I led and mentored a team of 10+ engineers at ZenHR and a team of 3+ at Oyster.
 
 ### 🛠️ Tech stack
 
