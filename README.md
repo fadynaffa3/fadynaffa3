@@ -42,6 +42,11 @@
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
 
+### 🧪 AI projects
+
+- 🏭 **Personal software factory.** Agents take planner, builder and reviewer roles, with human plan approval and token caps.
+- 🎙️ **Voice agent prototype.** Jordanian Arabic customer service for order lookups, cancellations and refunds, with limits enforced in code.
+
 ### ⭐ Featured projects
 
 | Project | What it is |
@@ -53,7 +58,7 @@
 
 ### 🏢 Where I've worked
 
-**Toptal** · **Oyster** · **revie.io** · **Talent Inc** · **Sensor Tower** · **Contentful** · **ZenHR** (Head of Engineering, technical co-founder) · **MenaITech** · **Prodigi Corporation**
+**Toptal** · **revie.io** · **Oyster** · **Sensor Tower** · **Contentful** · **Equiti Group** · **ZenHR** (Head of Engineering, technical co-founder) · **MenaITech** · **Prodigi Corporation**
 
 <p align="center">
   <i>Most of my day-to-day work lives in private company repos. See <a href="https://fadynaffa3.github.io/">my website</a> for the full story.</i>
